@@ -1,0 +1,1025 @@
+{
+  "origin": "https://myvisualstory.com",
+  "repository": "https://github.com/srinivasn462/visualstory-public-url",
+  "updated": "2026-12-11",
+  "count": 168,
+  "featured": {
+    "dxfToPdf": "https://myvisualstory.com/dxf-to-pdf-converter-online",
+    "ifcViewer": "https://myvisualstory.com/ifc-viewer-online",
+    "xrechnungViewer": "https://myvisualstory.com/xrechnung-zugferd-viewer-online",
+    "dxfViewer": "https://myvisualstory.com/free-dxf-viewer-online",
+    "freeToolsHub": "https://myvisualstory.com/free-online-tools",
+    "constructionHub": "https://myvisualstory.com/free-construction-cad-tools",
+    "einvoiceHub": "https://myvisualstory.com/free-e-invoice-banking-tools"
+  },
+  "urls": [
+    {
+      "path": "/",
+      "url": "https://myvisualstory.com/",
+      "label": "Home",
+      "category": "Product"
+    },
+    {
+      "path": "/india",
+      "url": "https://myvisualstory.com/india",
+      "label": "India",
+      "category": "Geo landing pages"
+    },
+    {
+      "path": "/malaysia",
+      "url": "https://myvisualstory.com/malaysia",
+      "label": "Malaysia",
+      "category": "Geo landing pages"
+    },
+    {
+      "path": "/singapore",
+      "url": "https://myvisualstory.com/singapore",
+      "label": "Singapore",
+      "category": "Geo landing pages"
+    },
+    {
+      "path": "/usa",
+      "url": "https://myvisualstory.com/usa",
+      "label": "Usa",
+      "category": "Geo landing pages"
+    },
+    {
+      "path": "/uk",
+      "url": "https://myvisualstory.com/uk",
+      "label": "Uk",
+      "category": "Geo landing pages"
+    },
+    {
+      "path": "/canada",
+      "url": "https://myvisualstory.com/canada",
+      "label": "Canada",
+      "category": "Geo landing pages"
+    },
+    {
+      "path": "/australia",
+      "url": "https://myvisualstory.com/australia",
+      "label": "Australia",
+      "category": "Geo landing pages"
+    },
+    {
+      "path": "/uae",
+      "url": "https://myvisualstory.com/uae",
+      "label": "Uae",
+      "category": "Geo landing pages"
+    },
+    {
+      "path": "/germany",
+      "url": "https://myvisualstory.com/germany",
+      "label": "Germany",
+      "category": "Geo landing pages"
+    },
+    {
+      "path": "/japan",
+      "url": "https://myvisualstory.com/japan",
+      "label": "Japan",
+      "category": "Geo landing pages"
+    },
+    {
+      "path": "/switzerland",
+      "url": "https://myvisualstory.com/switzerland",
+      "label": "Switzerland",
+      "category": "Geo landing pages"
+    },
+    {
+      "path": "/saudi-arabia",
+      "url": "https://myvisualstory.com/saudi-arabia",
+      "label": "Saudi Arabia",
+      "category": "Geo landing pages"
+    },
+    {
+      "path": "/marketing-collateral",
+      "url": "https://myvisualstory.com/marketing-collateral",
+      "label": "Marketing Collateral",
+      "category": "Product pages"
+    },
+    {
+      "path": "/civil-plans",
+      "url": "https://myvisualstory.com/civil-plans",
+      "label": "Civil Plans",
+      "category": "Product pages"
+    },
+    {
+      "path": "/free-dxf-viewer-online",
+      "url": "https://myvisualstory.com/free-dxf-viewer-online",
+      "label": "Free Dxf Viewer",
+      "category": "Construction & CAD"
+    },
+    {
+      "path": "/free-ai-tools",
+      "url": "https://myvisualstory.com/free-ai-tools",
+      "label": "Free Ai Tools",
+      "category": "Free tool hubs"
+    },
+    {
+      "path": "/free-pdf-tools",
+      "url": "https://myvisualstory.com/free-pdf-tools",
+      "label": "Free Pdf Tools",
+      "category": "Free tool hubs"
+    },
+    {
+      "path": "/free-image-tools",
+      "url": "https://myvisualstory.com/free-image-tools",
+      "label": "Free Image Tools",
+      "category": "Free tool hubs"
+    },
+    {
+      "path": "/free-developer-tools",
+      "url": "https://myvisualstory.com/free-developer-tools",
+      "label": "Free Developer Tools",
+      "category": "Free tool hubs"
+    },
+    {
+      "path": "/free-financial-calculators",
+      "url": "https://myvisualstory.com/free-financial-calculators",
+      "label": "Free Financial Calculators",
+      "category": "Free tools"
+    },
+    {
+      "path": "/free-construction-cad-tools",
+      "url": "https://myvisualstory.com/free-construction-cad-tools",
+      "label": "Free Construction Cad Tools",
+      "category": "Free tool hubs"
+    },
+    {
+      "path": "/free-e-invoice-banking-tools",
+      "url": "https://myvisualstory.com/free-e-invoice-banking-tools",
+      "label": "Free E Invoice Banking Tools",
+      "category": "Free tool hubs"
+    },
+    {
+      "path": "/free-presentation-tools",
+      "url": "https://myvisualstory.com/free-presentation-tools",
+      "label": "Free Presentation Tools",
+      "category": "Free tool hubs"
+    },
+    {
+      "path": "/free-startup-calculators",
+      "url": "https://myvisualstory.com/free-startup-calculators",
+      "label": "Free Startup Calculators",
+      "category": "Calculators"
+    },
+    {
+      "path": "/free-energy-home-calculators",
+      "url": "https://myvisualstory.com/free-energy-home-calculators",
+      "label": "Free Energy Home Calculators",
+      "category": "Free tools"
+    },
+    {
+      "path": "/free-property-investing-calculators",
+      "url": "https://myvisualstory.com/free-property-investing-calculators",
+      "label": "Free Property Investing Calculators",
+      "category": "Free tools"
+    },
+    {
+      "path": "/free-logistics-trade-calculators",
+      "url": "https://myvisualstory.com/free-logistics-trade-calculators",
+      "label": "Free Logistics Trade Calculators",
+      "category": "Free tools"
+    },
+    {
+      "path": "/json-formatter-online",
+      "url": "https://myvisualstory.com/json-formatter-online",
+      "label": "Json Formatter",
+      "category": "Developer tools"
+    },
+    {
+      "path": "/csv-to-json-converter-online",
+      "url": "https://myvisualstory.com/csv-to-json-converter-online",
+      "label": "Csv To Json Converter",
+      "category": "Developer tools"
+    },
+    {
+      "path": "/json-to-csv-converter-online",
+      "url": "https://myvisualstory.com/json-to-csv-converter-online",
+      "label": "Json To Csv Converter",
+      "category": "Developer tools"
+    },
+    {
+      "path": "/base64-encoder-decoder-online",
+      "url": "https://myvisualstory.com/base64-encoder-decoder-online",
+      "label": "Base64 Encoder Decoder",
+      "category": "Developer tools"
+    },
+    {
+      "path": "/url-encoder-decoder-online",
+      "url": "https://myvisualstory.com/url-encoder-decoder-online",
+      "label": "Url Encoder Decoder",
+      "category": "Developer tools"
+    },
+    {
+      "path": "/uuid-generator-online",
+      "url": "https://myvisualstory.com/uuid-generator-online",
+      "label": "Uuid Generator",
+      "category": "Developer tools"
+    },
+    {
+      "path": "/password-generator-online",
+      "url": "https://myvisualstory.com/password-generator-online",
+      "label": "Password Generator",
+      "category": "Developer tools"
+    },
+    {
+      "path": "/text-case-converter-online",
+      "url": "https://myvisualstory.com/text-case-converter-online",
+      "label": "Text Case Converter",
+      "category": "Developer tools"
+    },
+    {
+      "path": "/slug-generator-online",
+      "url": "https://myvisualstory.com/slug-generator-online",
+      "label": "Slug Generator",
+      "category": "Developer tools"
+    },
+    {
+      "path": "/percentage-calculator-online",
+      "url": "https://myvisualstory.com/percentage-calculator-online",
+      "label": "Percentage Calculator",
+      "category": "Free tools"
+    },
+    {
+      "path": "/age-calculator-online",
+      "url": "https://myvisualstory.com/age-calculator-online",
+      "label": "Age Calculator",
+      "category": "Free tools"
+    },
+    {
+      "path": "/date-difference-calculator-online",
+      "url": "https://myvisualstory.com/date-difference-calculator-online",
+      "label": "Date Difference Calculator",
+      "category": "Free tools"
+    },
+    {
+      "path": "/text-diff-checker-online",
+      "url": "https://myvisualstory.com/text-diff-checker-online",
+      "label": "Text Diff Checker",
+      "category": "Developer tools"
+    },
+    {
+      "path": "/sha256-hash-generator-online",
+      "url": "https://myvisualstory.com/sha256-hash-generator-online",
+      "label": "Sha256 Hash Generator",
+      "category": "Developer tools"
+    },
+    {
+      "path": "/qr-code-generator-online",
+      "url": "https://myvisualstory.com/qr-code-generator-online",
+      "label": "Qr Code Generator",
+      "category": "Image & branding tools"
+    },
+    {
+      "path": "/favicon-generator-online",
+      "url": "https://myvisualstory.com/favicon-generator-online",
+      "label": "Favicon Generator",
+      "category": "Image & branding tools"
+    },
+    {
+      "path": "/merge-pdf-online",
+      "url": "https://myvisualstory.com/merge-pdf-online",
+      "label": "Merge Pdf",
+      "category": "PDF & presentation tools"
+    },
+    {
+      "path": "/split-pdf-online",
+      "url": "https://myvisualstory.com/split-pdf-online",
+      "label": "Split Pdf",
+      "category": "PDF & presentation tools"
+    },
+    {
+      "path": "/rotate-pdf-online",
+      "url": "https://myvisualstory.com/rotate-pdf-online",
+      "label": "Rotate Pdf",
+      "category": "PDF & presentation tools"
+    },
+    {
+      "path": "/jpg-to-pdf-converter-online",
+      "url": "https://myvisualstory.com/jpg-to-pdf-converter-online",
+      "label": "Jpg To Pdf Converter",
+      "category": "PDF & presentation tools"
+    },
+    {
+      "path": "/pdf-to-jpg-converter-online",
+      "url": "https://myvisualstory.com/pdf-to-jpg-converter-online",
+      "label": "Pdf To Jpg Converter",
+      "category": "PDF & presentation tools"
+    },
+    {
+      "path": "/compress-pdf-online",
+      "url": "https://myvisualstory.com/compress-pdf-online",
+      "label": "Compress Pdf",
+      "category": "PDF & presentation tools"
+    },
+    {
+      "path": "/pdf-watermark-online",
+      "url": "https://myvisualstory.com/pdf-watermark-online",
+      "label": "Pdf Watermark",
+      "category": "PDF & presentation tools"
+    },
+    {
+      "path": "/ai-token-counter-online",
+      "url": "https://myvisualstory.com/ai-token-counter-online",
+      "label": "Ai Token Counter",
+      "category": "AI tools"
+    },
+    {
+      "path": "/ai-api-cost-calculator-online",
+      "url": "https://myvisualstory.com/ai-api-cost-calculator-online",
+      "label": "Ai Api Cost Calculator",
+      "category": "AI tools"
+    },
+    {
+      "path": "/llm-context-window-calculator-online",
+      "url": "https://myvisualstory.com/llm-context-window-calculator-online",
+      "label": "Llm Context Window Calculator",
+      "category": "AI tools"
+    },
+    {
+      "path": "/chatgpt-prompt-generator-online",
+      "url": "https://myvisualstory.com/chatgpt-prompt-generator-online",
+      "label": "Chatgpt Prompt Generator",
+      "category": "AI tools"
+    },
+    {
+      "path": "/ai-system-prompt-generator-online",
+      "url": "https://myvisualstory.com/ai-system-prompt-generator-online",
+      "label": "Ai System Prompt Generator",
+      "category": "AI tools"
+    },
+    {
+      "path": "/ai-image-prompt-generator-online",
+      "url": "https://myvisualstory.com/ai-image-prompt-generator-online",
+      "label": "Ai Image Prompt Generator",
+      "category": "AI tools"
+    },
+    {
+      "path": "/pdf-measure-takeoff-tool-online",
+      "url": "https://myvisualstory.com/pdf-measure-takeoff-tool-online",
+      "label": "Pdf Measure Takeoff Tool",
+      "category": "Construction & CAD"
+    },
+    {
+      "path": "/ifc-viewer-online",
+      "url": "https://myvisualstory.com/ifc-viewer-online",
+      "label": "Ifc Viewer",
+      "category": "Construction & CAD"
+    },
+    {
+      "path": "/kml-to-dxf-converter-online",
+      "url": "https://myvisualstory.com/kml-to-dxf-converter-online",
+      "label": "Kml To Dxf Converter",
+      "category": "Construction & CAD"
+    },
+    {
+      "path": "/dxf-to-kml-converter-online",
+      "url": "https://myvisualstory.com/dxf-to-kml-converter-online",
+      "label": "Dxf To Kml Converter",
+      "category": "Construction & CAD"
+    },
+    {
+      "path": "/cut-and-fill-calculator-online",
+      "url": "https://myvisualstory.com/cut-and-fill-calculator-online",
+      "label": "Cut And Fill Calculator",
+      "category": "Construction & CAD"
+    },
+    {
+      "path": "/stormwater-detention-calculator",
+      "url": "https://myvisualstory.com/stormwater-detention-calculator",
+      "label": "Stormwater Detention Calculator",
+      "category": "Construction & CAD"
+    },
+    {
+      "path": "/time-of-concentration-calculator",
+      "url": "https://myvisualstory.com/time-of-concentration-calculator",
+      "label": "Time Of Concentration Calculator",
+      "category": "Construction & CAD"
+    },
+    {
+      "path": "/xrechnung-zugferd-viewer-online",
+      "url": "https://myvisualstory.com/xrechnung-zugferd-viewer-online",
+      "label": "Xrechnung Zugferd Viewer",
+      "category": "E-invoicing & banking"
+    },
+    {
+      "path": "/camt053-to-excel-converter-online",
+      "url": "https://myvisualstory.com/camt053-to-excel-converter-online",
+      "label": "Camt053 To Excel Converter",
+      "category": "E-invoicing & banking"
+    },
+    {
+      "path": "/epc-qr-code-generator-girocode",
+      "url": "https://myvisualstory.com/epc-qr-code-generator-girocode",
+      "label": "Epc Qr Code Generator Girocode",
+      "category": "E-invoicing & banking"
+    },
+    {
+      "path": "/swiss-qr-bill-generator-online",
+      "url": "https://myvisualstory.com/swiss-qr-bill-generator-online",
+      "label": "Swiss Qr Bill Generator",
+      "category": "E-invoicing & banking"
+    },
+    {
+      "path": "/edi-x12-viewer-online",
+      "url": "https://myvisualstory.com/edi-x12-viewer-online",
+      "label": "Edi X12 Viewer",
+      "category": "E-invoicing & banking"
+    },
+    {
+      "path": "/safe-note-calculator",
+      "url": "https://myvisualstory.com/safe-note-calculator",
+      "label": "Safe Note Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/startup-runway-calculator",
+      "url": "https://myvisualstory.com/startup-runway-calculator",
+      "label": "Startup Runway Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/tam-sam-som-calculator",
+      "url": "https://myvisualstory.com/tam-sam-som-calculator",
+      "label": "Tam Sam Som Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/pdf-preflight-check-online",
+      "url": "https://myvisualstory.com/pdf-preflight-check-online",
+      "label": "Pdf Preflight Check",
+      "category": "PDF & presentation tools"
+    },
+    {
+      "path": "/pdf-accessibility-checker-online",
+      "url": "https://myvisualstory.com/pdf-accessibility-checker-online",
+      "label": "Pdf Accessibility Checker",
+      "category": "PDF & presentation tools"
+    },
+    {
+      "path": "/compare-pdf-online",
+      "url": "https://myvisualstory.com/compare-pdf-online",
+      "label": "Compare Pdf",
+      "category": "PDF & presentation tools"
+    },
+    {
+      "path": "/redact-pdf-online",
+      "url": "https://myvisualstory.com/redact-pdf-online",
+      "label": "Redact Pdf",
+      "category": "PDF & presentation tools"
+    },
+    {
+      "path": "/pdf-booklet-maker-online",
+      "url": "https://myvisualstory.com/pdf-booklet-maker-online",
+      "label": "Pdf Booklet Maker",
+      "category": "PDF & presentation tools"
+    },
+    {
+      "path": "/pdf-to-mp4-video-converter-online",
+      "url": "https://myvisualstory.com/pdf-to-mp4-video-converter-online",
+      "label": "Pdf To Mp4 Video Converter",
+      "category": "PDF & presentation tools"
+    },
+    {
+      "path": "/pptx-speaker-notes-extractor",
+      "url": "https://myvisualstory.com/pptx-speaker-notes-extractor",
+      "label": "Pptx Speaker Notes Extractor",
+      "category": "PDF & presentation tools"
+    },
+    {
+      "path": "/compress-pptx-online",
+      "url": "https://myvisualstory.com/compress-pptx-online",
+      "label": "Compress Pptx",
+      "category": "PDF & presentation tools"
+    },
+    {
+      "path": "/solar-panel-calculator",
+      "url": "https://myvisualstory.com/solar-panel-calculator",
+      "label": "Solar Panel Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/heat-loss-calculator",
+      "url": "https://myvisualstory.com/heat-loss-calculator",
+      "label": "Heat Loss Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/stair-calculator-online",
+      "url": "https://myvisualstory.com/stair-calculator-online",
+      "label": "Stair Calculator",
+      "category": "Free tools"
+    },
+    {
+      "path": "/voltage-drop-calculator",
+      "url": "https://myvisualstory.com/voltage-drop-calculator",
+      "label": "Voltage Drop Calculator",
+      "category": "Free tools"
+    },
+    {
+      "path": "/rental-property-calculator",
+      "url": "https://myvisualstory.com/rental-property-calculator",
+      "label": "Rental Property Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/mortgage-payoff-calculator",
+      "url": "https://myvisualstory.com/mortgage-payoff-calculator",
+      "label": "Mortgage Payoff Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/dcf-valuation-calculator",
+      "url": "https://myvisualstory.com/dcf-valuation-calculator",
+      "label": "Dcf Valuation Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/npv-irr-calculator",
+      "url": "https://myvisualstory.com/npv-irr-calculator",
+      "label": "Npv Irr Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/gpx-to-dxf-converter-online",
+      "url": "https://myvisualstory.com/gpx-to-dxf-converter-online",
+      "label": "Gpx To Dxf Converter",
+      "category": "Construction & CAD"
+    },
+    {
+      "path": "/cbm-volumetric-weight-calculator",
+      "url": "https://myvisualstory.com/cbm-volumetric-weight-calculator",
+      "label": "Cbm Volumetric Weight Calculator",
+      "category": "Free tools"
+    },
+    {
+      "path": "/landed-cost-calculator",
+      "url": "https://myvisualstory.com/landed-cost-calculator",
+      "label": "Landed Cost Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/employee-cost-calculator",
+      "url": "https://myvisualstory.com/employee-cost-calculator",
+      "label": "Employee Cost Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/ltv-cac-calculator",
+      "url": "https://myvisualstory.com/ltv-cac-calculator",
+      "label": "Ltv Cac Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/electricity-cost-calculator-online",
+      "url": "https://myvisualstory.com/electricity-cost-calculator-online",
+      "label": "Electricity Cost Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/house-flip-calculator",
+      "url": "https://myvisualstory.com/house-flip-calculator",
+      "label": "House Flip Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/pallet-calculator-online",
+      "url": "https://myvisualstory.com/pallet-calculator-online",
+      "label": "Pallet Calculator",
+      "category": "Free tools"
+    },
+    {
+      "path": "/mt940-to-excel-converter-online",
+      "url": "https://myvisualstory.com/mt940-to-excel-converter-online",
+      "label": "Mt940 To Excel Converter",
+      "category": "E-invoicing & banking"
+    },
+    {
+      "path": "/pain001-payment-file-viewer",
+      "url": "https://myvisualstory.com/pain001-payment-file-viewer",
+      "label": "Pain001 Payment File Viewer",
+      "category": "E-invoicing & banking"
+    },
+    {
+      "path": "/edifact-viewer-online",
+      "url": "https://myvisualstory.com/edifact-viewer-online",
+      "label": "Edifact Viewer",
+      "category": "E-invoicing & banking"
+    },
+    {
+      "path": "/bai2-to-excel-converter-online",
+      "url": "https://myvisualstory.com/bai2-to-excel-converter-online",
+      "label": "Bai2 To Excel Converter",
+      "category": "E-invoicing & banking"
+    },
+    {
+      "path": "/demurrage-detention-calculator",
+      "url": "https://myvisualstory.com/demurrage-detention-calculator",
+      "label": "Demurrage Detention Calculator",
+      "category": "Free tools"
+    },
+    {
+      "path": "/construction-rate-build-up-calculator",
+      "url": "https://myvisualstory.com/construction-rate-build-up-calculator",
+      "label": "Construction Rate Build Up Calculator",
+      "category": "Construction & CAD"
+    },
+    {
+      "path": "/room-cooling-load-calculator",
+      "url": "https://myvisualstory.com/room-cooling-load-calculator",
+      "label": "Room Cooling Load Calculator",
+      "category": "Free tools"
+    },
+    {
+      "path": "/construction-retention-calculator",
+      "url": "https://myvisualstory.com/construction-retention-calculator",
+      "label": "Construction Retention Calculator",
+      "category": "Construction & CAD"
+    },
+    {
+      "path": "/withholding-tax-gross-up-calculator",
+      "url": "https://myvisualstory.com/withholding-tax-gross-up-calculator",
+      "label": "Withholding Tax Gross Up Calculator",
+      "category": "Free tools"
+    },
+    {
+      "path": "/container-vgm-calculator",
+      "url": "https://myvisualstory.com/container-vgm-calculator",
+      "label": "Container Vgm Calculator",
+      "category": "Free tools"
+    },
+    {
+      "path": "/glaser-condensation-calculator",
+      "url": "https://myvisualstory.com/glaser-condensation-calculator",
+      "label": "Glaser Condensation Calculator",
+      "category": "Free tools"
+    },
+    {
+      "path": "/conduit-fill-calculator",
+      "url": "https://myvisualstory.com/conduit-fill-calculator",
+      "label": "Conduit Fill Calculator",
+      "category": "Free tools"
+    },
+    {
+      "path": "/loan-calculator-online",
+      "url": "https://myvisualstory.com/loan-calculator-online",
+      "label": "Loan Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/mortgage-calculator-online",
+      "url": "https://myvisualstory.com/mortgage-calculator-online",
+      "label": "Mortgage Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/compound-interest-calculator-online",
+      "url": "https://myvisualstory.com/compound-interest-calculator-online",
+      "label": "Compound Interest Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/savings-calculator-online",
+      "url": "https://myvisualstory.com/savings-calculator-online",
+      "label": "Savings Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/simple-interest-calculator-online",
+      "url": "https://myvisualstory.com/simple-interest-calculator-online",
+      "label": "Simple Interest Calculator",
+      "category": "Free tools"
+    },
+    {
+      "path": "/savings-goal-calculator-online",
+      "url": "https://myvisualstory.com/savings-goal-calculator-online",
+      "label": "Savings Goal Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/retirement-calculator-online",
+      "url": "https://myvisualstory.com/retirement-calculator-online",
+      "label": "Retirement Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/inflation-calculator-online",
+      "url": "https://myvisualstory.com/inflation-calculator-online",
+      "label": "Inflation Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/currency-converter-calculator-online",
+      "url": "https://myvisualstory.com/currency-converter-calculator-online",
+      "label": "Currency Converter Calculator",
+      "category": "Free tools"
+    },
+    {
+      "path": "/vat-sales-tax-calculator-online",
+      "url": "https://myvisualstory.com/vat-sales-tax-calculator-online",
+      "label": "Vat Sales Tax Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/discount-calculator-online",
+      "url": "https://myvisualstory.com/discount-calculator-online",
+      "label": "Discount Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/tip-split-calculator-online",
+      "url": "https://myvisualstory.com/tip-split-calculator-online",
+      "label": "Tip Split Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/profit-margin-calculator-online",
+      "url": "https://myvisualstory.com/profit-margin-calculator-online",
+      "label": "Profit Margin Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/break-even-calculator-online",
+      "url": "https://myvisualstory.com/break-even-calculator-online",
+      "label": "Break Even Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/roi-calculator-online",
+      "url": "https://myvisualstory.com/roi-calculator-online",
+      "label": "Roi Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/cagr-calculator-online",
+      "url": "https://myvisualstory.com/cagr-calculator-online",
+      "label": "Cagr Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/budget-calculator-online",
+      "url": "https://myvisualstory.com/budget-calculator-online",
+      "label": "Budget Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/hourly-salary-calculator-online",
+      "url": "https://myvisualstory.com/hourly-salary-calculator-online",
+      "label": "Hourly Salary Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/dxf-to-pdf-converter-online",
+      "url": "https://myvisualstory.com/dxf-to-pdf-converter-online",
+      "label": "Dxf To Pdf Converter",
+      "category": "Construction & CAD"
+    },
+    {
+      "path": "/xml-to-json-converter-online",
+      "url": "https://myvisualstory.com/xml-to-json-converter-online",
+      "label": "Xml To Json Converter",
+      "category": "Developer tools"
+    },
+    {
+      "path": "/soap-to-json-converter-online",
+      "url": "https://myvisualstory.com/soap-to-json-converter-online",
+      "label": "Soap To Json Converter",
+      "category": "Developer tools"
+    },
+    {
+      "path": "/resize-image-online-free",
+      "url": "https://myvisualstory.com/resize-image-online-free",
+      "label": "Resize Image",
+      "category": "Image & branding tools"
+    },
+    {
+      "path": "/resize-logo-online-free",
+      "url": "https://myvisualstory.com/resize-logo-online-free",
+      "label": "Resize Logo",
+      "category": "Image & branding tools"
+    },
+    {
+      "path": "/improve-image-quality-online",
+      "url": "https://myvisualstory.com/improve-image-quality-online",
+      "label": "Improve Image Quality",
+      "category": "Image & branding tools"
+    },
+    {
+      "path": "/4k-image-generator-online",
+      "url": "https://myvisualstory.com/4k-image-generator-online",
+      "label": "4k Image Generator",
+      "category": "Image & branding tools"
+    },
+    {
+      "path": "/emi-calculator-online",
+      "url": "https://myvisualstory.com/emi-calculator-online",
+      "label": "Emi Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/gst-calculator-online",
+      "url": "https://myvisualstory.com/gst-calculator-online",
+      "label": "Gst Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/sip-calculator-online",
+      "url": "https://myvisualstory.com/sip-calculator-online",
+      "label": "Sip Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/fd-calculator-online",
+      "url": "https://myvisualstory.com/fd-calculator-online",
+      "label": "Fd Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/income-tax-calculator-online",
+      "url": "https://myvisualstory.com/income-tax-calculator-online",
+      "label": "Income Tax Calculator",
+      "category": "Calculators"
+    },
+    {
+      "path": "/plot-far-setback-checker",
+      "url": "https://myvisualstory.com/plot-far-setback-checker",
+      "label": "Plot Far Setback Checker",
+      "category": "Construction & CAD"
+    },
+    {
+      "path": "/manning-pipe-size-calculator",
+      "url": "https://myvisualstory.com/manning-pipe-size-calculator",
+      "label": "Manning Pipe Size Calculator",
+      "category": "Construction & CAD"
+    },
+    {
+      "path": "/stopping-sight-distance-calculator",
+      "url": "https://myvisualstory.com/stopping-sight-distance-calculator",
+      "label": "Stopping Sight Distance Calculator",
+      "category": "Construction & CAD"
+    },
+    {
+      "path": "/rational-method-peak-flow-calculator",
+      "url": "https://myvisualstory.com/rational-method-peak-flow-calculator",
+      "label": "Rational Method Peak Flow Calculator",
+      "category": "Construction & CAD"
+    },
+    {
+      "path": "/slope-converter-online",
+      "url": "https://myvisualstory.com/slope-converter-online",
+      "label": "Slope Converter",
+      "category": "Free tools"
+    },
+    {
+      "path": "/unit-converter-ft-m-sqft-sqm",
+      "url": "https://myvisualstory.com/unit-converter-ft-m-sqft-sqm",
+      "label": "Unit Converter Ft M Sqft Sqm",
+      "category": "Free tools"
+    },
+    {
+      "path": "/image-compressor-online",
+      "url": "https://myvisualstory.com/image-compressor-online",
+      "label": "Image Compressor",
+      "category": "Image & branding tools"
+    },
+    {
+      "path": "/jpg-to-png-converter-online",
+      "url": "https://myvisualstory.com/jpg-to-png-converter-online",
+      "label": "Jpg To Png Converter",
+      "category": "Image & branding tools"
+    },
+    {
+      "path": "/png-to-jpg-converter-online",
+      "url": "https://myvisualstory.com/png-to-jpg-converter-online",
+      "label": "Png To Jpg Converter",
+      "category": "Image & branding tools"
+    },
+    {
+      "path": "/heic-to-jpg-converter-online",
+      "url": "https://myvisualstory.com/heic-to-jpg-converter-online",
+      "label": "Heic To Jpg Converter",
+      "category": "Image & branding tools"
+    },
+    {
+      "path": "/webp-to-jpg-converter-online",
+      "url": "https://myvisualstory.com/webp-to-jpg-converter-online",
+      "label": "Webp To Jpg Converter",
+      "category": "Image & branding tools"
+    },
+    {
+      "path": "/image-to-webp-converter-online",
+      "url": "https://myvisualstory.com/image-to-webp-converter-online",
+      "label": "Image To Webp Converter",
+      "category": "Image & branding tools"
+    },
+    {
+      "path": "/crop-image-online",
+      "url": "https://myvisualstory.com/crop-image-online",
+      "label": "Crop Image",
+      "category": "Image & branding tools"
+    },
+    {
+      "path": "/rotate-image-online",
+      "url": "https://myvisualstory.com/rotate-image-online",
+      "label": "Rotate Image",
+      "category": "Image & branding tools"
+    },
+    {
+      "path": "/image-color-picker-online",
+      "url": "https://myvisualstory.com/image-color-picker-online",
+      "label": "Image Color Picker",
+      "category": "Image & branding tools"
+    },
+    {
+      "path": "/remove-exif-online",
+      "url": "https://myvisualstory.com/remove-exif-online",
+      "label": "Remove Exif",
+      "category": "Image & branding tools"
+    },
+    {
+      "path": "/svg-to-png-converter-online",
+      "url": "https://myvisualstory.com/svg-to-png-converter-online",
+      "label": "Svg To Png Converter",
+      "category": "Image & branding tools"
+    },
+    {
+      "path": "/image-to-base64-online",
+      "url": "https://myvisualstory.com/image-to-base64-online",
+      "label": "Image To Base64",
+      "category": "Image & branding tools"
+    },
+    {
+      "path": "/word-counter-online",
+      "url": "https://myvisualstory.com/word-counter-online",
+      "label": "Word Counter",
+      "category": "Developer tools"
+    },
+    {
+      "path": "/christmas-cards",
+      "url": "https://myvisualstory.com/christmas-cards",
+      "label": "Christmas Cards",
+      "category": "Product pages"
+    },
+    {
+      "path": "/festival-cards",
+      "url": "https://myvisualstory.com/festival-cards",
+      "label": "Festival Cards",
+      "category": "Product pages"
+    },
+    {
+      "path": "/card-for-someone-special",
+      "url": "https://myvisualstory.com/card-for-someone-special",
+      "label": "Card For Someone Special",
+      "category": "Product pages"
+    },
+    {
+      "path": "/free-online-tools",
+      "url": "https://myvisualstory.com/free-online-tools",
+      "label": "Free Online Tools",
+      "category": "Free tool hubs"
+    },
+    {
+      "path": "/pricing",
+      "url": "https://myvisualstory.com/pricing",
+      "label": "Pricing",
+      "category": "Product pages"
+    },
+    {
+      "path": "/signup",
+      "url": "https://myvisualstory.com/signup",
+      "label": "Signup",
+      "category": "Product pages"
+    },
+    {
+      "path": "/about",
+      "url": "https://myvisualstory.com/about",
+      "label": "About",
+      "category": "Product pages"
+    },
+    {
+      "path": "/contact",
+      "url": "https://myvisualstory.com/contact",
+      "label": "Contact",
+      "category": "Product pages"
+    },
+    {
+      "path": "/privacy-policy",
+      "url": "https://myvisualstory.com/privacy-policy",
+      "label": "Privacy Policy",
+      "category": "Product pages"
+    },
+    {
+      "path": "/terms-conditions",
+      "url": "https://myvisualstory.com/terms-conditions",
+      "label": "Terms Conditions",
+      "category": "Product pages"
+    },
+    {
+      "path": "/security",
+      "url": "https://myvisualstory.com/security",
+      "label": "Security",
+      "category": "Product pages"
+    }
+  ]
+}
